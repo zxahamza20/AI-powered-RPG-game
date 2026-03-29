@@ -37,7 +37,6 @@ No two playthroughs are ever the same.
 | AI Game Master | Claude API (Anthropic) |
 | Sound | Howler.js |
 | Save System | localStorage |
-| Deployment | GitHub Pages |
 
 ---
 
@@ -132,21 +131,6 @@ Respond with:
 Return as JSON: { scene, enemy, narration, loot }
 Keep under 80 words. Stay in fantasy character always.
 `;
-```
-
-## 🚢 Deployment
-
-```bash
-# Install gh-pages
-npm install gh-pages --save-dev
-
-# Add to package.json scripts:
-# "predeploy": "npm run build"
-# "deploy": "gh-pages -d build"
-# "homepage": "https://your-username.github.io/shadowquest-ai"
-
-# Deploy!
-npm run deploy
 ```
 
 ---
