@@ -134,18 +134,6 @@ Keep under 80 words. Stay in fantasy character always.
 `;
 ```
 
----
-
-## 🗓️ Development Timeline
-
-| Week | Deliverable |
-|---|---|
-| Week 6 (by 4/5) | Game UI shell — character select, arena layout, CSS animations |
-| Week 7 (by 4/12) | Claude API integration, combat system, enemy animations |
-| Week 8 (by 4/19) | World map, loot system, pet leveling, sound, GitHub Pages deploy |
-
----
-
 ## 🚢 Deployment
 
 ```bash
@@ -185,10 +173,9 @@ npm run deploy
 
 ## 📬 Contact
 
-Built by **[Your Name]**
-- GitHub: [@your-username](https://github.com/your-username)
-- Portfolio: [your-portfolio.com](https://your-portfolio.com)
+Built by **[Hamza Munis]**
+- GitHub: [@zxahamza20](https://github.com/zxahamza20)
 
 ---
 
-*Made with ❤️ and way too many potions 🧪*
+
